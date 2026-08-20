@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#113a96">
+<title>DEM Signature · Cliccabile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="shell">
+  <div class="topbar">
+    <div class="brand"><div><strong>DEM Signature Studio</strong><span>Identica + contatti realmente cliccabili</span></div></div>
+    <div class="status" id="hostingStatus">Controllo hosting…</div>
+  </div>
+
+  <section class="hero">
+    <div class="card intro">
+      <div class="eyebrow">DEM SUPERMERCATI · OUTLOOK</div>
+      <h1>Stesso design.<br>Ora è davvero cliccabile.</h1>
+      <p>Il layout non è stato ridisegnato. La firma è stata divisa in sezioni invisibili, così <strong>sito, LinkedIn, posizione, telefono ed email</strong> sono link veri senza alterare l’aspetto approvato.</p>
+      <div class="pills"><span class="pill">Design invariato</span><span class="pill">Logo shine</span><span class="pill">5 link reali</span><span class="pill">Outlook-ready</span></div>
+    </div>
+    <div class="card preview-card">
+      <div class="preview-head"><h2>Anteprima reale</h2><span class="status ok">Link attivi</span></div>
+      <div class="preview-stage"><div class="signature-preview" id="signaturePreview"></div></div>
+    </div>
+  </section>
+
+  <section class="workspace" style="margin-top:20px;">
+    <div class="card panel">
+      <h3>Azioni</h3>
+      <p class="panel-sub">Dopo la pubblicazione su GitHub Pages, usa il primo pulsante e incolla direttamente in Outlook.</p>
+      <div class="actions">
+        <button class="btn primary" id="copyAnimated" type="button">Copia firma animata + link</button>
+        <button class="btn secondary" id="copyStatic" type="button">Copia fallback statico</button>
+        <button class="btn secondary" id="selectSignature" type="button">Seleziona firma</button>
+        <button class="btn secondary" id="downloadHtml" type="button">Scarica HTML</button>
+      </div>
+      <div class="note"><strong>Link inclusi:</strong> sito web, LinkedIn, Google Maps, telefono e email. Il logo continua ad avere solo l’effetto di brillantezza.</div>
+    </div>
+
+    <div class="card panel">
+      <h3>Installazione</h3>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><strong>GitHub</strong><p>Carica tutti i file del pacchetto nella root del repository.</p></div></div>
+        <div class="step"><div class="num">2</div><div><strong>GitHub Pages</strong><p>Settings → Pages → Deploy from a branch → main → /(root).</p></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Copia</strong><p>Apri la pagina pubblicata e premi “Copia firma animata + link”.</p></div></div>
+        <div class="step"><div class="num">4</div><div><strong>Outlook</strong><p>Impostazioni → Account → Firme → crea firma → incolla → salva.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <div class="footer">DEM Signature · pixel-locked clickable edition</div>
+</main>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
